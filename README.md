@@ -95,4 +95,4 @@ README.md                         This file
 
 ## Credit
 
-The app code closely follows the [Customer Support Voice Agent](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/voice_ai_agents/customer_support_voice_agent) example in the open-source [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) collection by Shubham Saboo, which is published under the Apache License 2.0.
+`customer_support_voice_agent.py` and `requirements .txt` are unchanged copies from the [Customer Support Voice Agent](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/voice_ai_agents/customer_support_voice_agent) example, as it was in October 2026, in the open-source [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) collection by Shubham Saboo, which is published under the Apache License 2.0. That license covers those two files only, and a copy of it is in [`third_party/awesome-llm-apps/LICENSE`](third_party/awesome-llm-apps/LICENSE).
